@@ -6,9 +6,9 @@ You place these ships in the Mission Editor like any other ship. **They are AI o
 
 **Current version: 0.1.23**
 
-<img width="800" alt="Spruance class destroyer Peterson" src="images/spruance-peterson.jpg" />
+<img width="800" alt="John Young launching a Tomahawk from the Mk 41 launcher in DCS" src="images/john-young-tomahawk-launch.jpg" />
 
-*The pictures on this page are renders of the mod's models, not screenshots from DCS.*
+*John Young launches a Tomahawk from the Mk 41 launcher. This picture is from DCS. The others on this page are renders of the mod's models.*
 
 ## AI Usage Disclosure
 Parts of this mod were made with generative AI. I used Claude, an AI model made by Anthropic, for all versions.
