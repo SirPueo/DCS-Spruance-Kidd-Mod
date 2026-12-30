@@ -8,7 +8,7 @@ You place these ships in the Mission Editor like any other ship. **They are AI o
 
 <img width="800" alt="John Young launching a Tomahawk from the Mk 41 launcher in DCS" src="images/john-young-tomahawk-launch.jpg" />
 
-*John Young launches a Tomahawk from the Mk 41 launcher in DCS. Pictures marked "in DCS" are screenshots. The others on this page are renders of the mod's models.*
+*John Young launches a Tomahawk from the Mk 41 launcher. The pictures on this page are from DCS unless they are marked as renders.*
 
 ## AI Usage Disclosure
 Parts of this mod were made with generative AI. I used Claude, an AI model made by Anthropic, for all versions.
@@ -73,15 +73,19 @@ The first US Navy destroyers with gas turbine engines, built to hunt submarines 
 
 <img width="800" alt="Spruance as built in 1975" src="images/spruance-1975.jpg" />
 
-*Spruance as built, with the ASROC launcher in front of the bridge*
+*Spruance as built, in the rain*
 
-<img width="800" alt="Comte de Grasse with Tomahawk box launchers" src="images/spruance-tomahawk.jpg" />
+<img width="800" alt="Comte de Grasse with a Seahawk on her flight deck" src="images/comte-de-grasse-helicopter.jpg" />
 
-*Comte de Grasse with the armored Tomahawk boxes*
+*Comte de Grasse with a Seahawk on her flight deck*
+
+<img width="800" alt="Render of Comte de Grasse with Tomahawk box launchers" src="images/spruance-tomahawk.jpg" />
+
+*Comte de Grasse with the armored Tomahawk boxes on each side of the ASROC launcher (render)*
 
 <img width="800" alt="Elliot firing a RAM missile in DCS" src="images/elliot-ram-launch.jpg" />
 
-*Elliot fires a RAM missile from the launcher on her stern in DCS*
+*Elliot fires a RAM missile from the launcher on her stern*
 
 **Arthur W. Radford** got a closed composite mast in 1997, with the radars inside.
 
@@ -91,29 +95,49 @@ The first US Navy destroyers with gas turbine engines, built to hunt submarines 
 
 <img width="800" alt="Paul F. Foster as the Self Defense Test Ship" src="images/foster.jpg" />
 
+<img width="800" alt="Paul F. Foster from astern" src="images/foster-stern.jpg" />
+
 ### Kouroosh Class
 Iran ordered six air defense ships on the Spruance hull. Two were cancelled in 1976 and the other four in 1979, and the US Navy finished those four as the Kidd class. All six Iranian names are in the livery list. The 1988 refit is a what-if version with Harpoon and Phalanx.
 
-<img width="800" alt="Kouroosh as ordered by Iran" src="images/kouroosh.jpg" />
+<img width="800" alt="Nader, a Kouroosh class cruiser, as ordered by Iran" src="images/kouroosh.jpg" />
+
+*Nader, as ordered by Iran. The US Navy finished this ship as USS Scott.*
 
 ### Kidd Class
-| 1981, as commissioned | New Threat Upgrade |
-| --- | --- |
-| <img width="400" alt="Kidd in 1981" src="images/kidd-1981.jpg" /> | <img width="400" alt="Kidd after the New Threat Upgrade" src="images/kidd-ntu.jpg" /> |
+The four ships that Iran cancelled, finished for the US Navy. The New Threat Upgrade brought SM-2 and new radars.
+
+<img width="800" alt="Kidd after the New Threat Upgrade" src="images/kidd-ntu.jpg" />
+
+*Kidd after the New Threat Upgrade*
+
+<img width="800" alt="Kidd launching an SM-2" src="images/kidd-sm2-launch.jpg" />
+
+*Kidd launches an SM-2*
+
+<img width="800" alt="Kidd after dark with her navigation lights on" src="images/kidd-night.jpg" />
+
+*Navigation lights after dark (picture brightened)*
+
+<img width="800" alt="Render of Kidd as commissioned in 1981" src="images/kidd-1981.jpg" />
+
+*Kidd as commissioned in 1981 (render)*
 
 ### Kee Lung Class
 The same four Kidds in Taiwan's navy, with 68 SM-2.
 
-<img width="800" alt="Kee Lung" src="images/kee-lung.jpg" />
+<img width="800" alt="Render of Kee Lung" src="images/kee-lung.jpg" />
+
+*Kee Lung (render)*
 
 DCS has no Taiwan, so place these ships under the USA or CJTF Blue.
 
 ### Damage
 Each ship is divided into 14 to 20 parts. Hits leave marks on the part that was hit, and a weapon should be lost with the part it stands on. From about 60% damage, holes open in the plating, guns and launchers bend, and the masts give way.
 
-<img width="800" alt="Kidd with every part heavily damaged" src="images/damage.jpg" />
+<img width="800" alt="Hayler on fire with a hole in her hull" src="images/damage.jpg" />
 
-*Kidd with every part heavily damaged*
+*Hayler on fire, with a hole torn in her hull*
 
 ## Measured in DCS
 Distance at the first launch against an unarmed An-26 flying straight at the ship:
