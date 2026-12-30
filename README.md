@@ -8,7 +8,7 @@ You place these ships in the Mission Editor like any other ship. **They are AI o
 
 <img width="800" alt="John Young launching a Tomahawk from the Mk 41 launcher in DCS" src="images/john-young-tomahawk-launch.jpg" />
 
-*John Young launches a Tomahawk from the Mk 41 launcher. This picture is from DCS. The others on this page are renders of the mod's models.*
+*John Young launches a Tomahawk from the Mk 41 launcher in DCS. Pictures marked "in DCS" are screenshots. The others on this page are renders of the mod's models.*
 
 ## AI Usage Disclosure
 Parts of this mod were made with generative AI. I used Claude, an AI model made by Anthropic, for all versions.
@@ -78,6 +78,10 @@ The first US Navy destroyers with gas turbine engines, built to hunt submarines 
 <img width="800" alt="Comte de Grasse with Tomahawk box launchers" src="images/spruance-tomahawk.jpg" />
 
 *Comte de Grasse with the armored Tomahawk boxes*
+
+<img width="800" alt="Elliot firing a RAM missile in DCS" src="images/elliot-ram-launch.jpg" />
+
+*Elliot fires a RAM missile from the launcher on her stern in DCS*
 
 **Arthur W. Radford** got a closed composite mast in 1997, with the radars inside.
 
